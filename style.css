@@ -47,6 +47,8 @@ h3 { font-size: 1.2rem; margin-bottom: .35rem; }
 .brand { display: flex; align-items: center; gap: 8px; text-decoration: none; }
 .brand-ss { font-family: 'Playfair Display', serif; font-weight: 800; background: var(--gold); color: var(--maroon-dark); border-radius: 8px; padding: 2px 8px; font-size: 1.1rem; }
 .brand-text { font-family: 'Playfair Display', serif; font-weight: 700; color: #fff; font-size: 1.25rem; }
+.logo { height: 46px; width: auto; border-radius: 6px; display: block; }
+.logo-footer { height: 56px; margin-bottom: 8px; }
 .nav-links { display: flex; align-items: center; gap: 26px; }
 .nav-links a:not(.btn) { color: #f6e9dc; text-decoration: none; font-weight: 500; font-size: .95rem; position: relative; }
 .nav-links a:not(.btn)::after { content: ''; position: absolute; left: 0; bottom: -4px; width: 0; height: 2px; background: var(--gold); transition: width .25s; }
