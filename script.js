@@ -108,11 +108,13 @@ document.addEventListener("DOMContentLoaded", () => {
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 
-  // Scroll reveal
-  const io = new IntersectionObserver(entries => entries.forEach(en => {
-    if (en.isIntersecting) { en.target.classList.add("visible"); io.unobserve(en.target); }
-  }), { threshold: 0.12 });
-  $$(".reveal").forEach(el => io.observe(el));
+  // Scroll reveal (fades sections in as they enter the screen)
+  const reveal = () => $$(".reveal:not(.visible)").forEach(el => {
+    if (el.getBoundingClientRect().top < window.innerHeight * 0.92) el.classList.add("visible");
+  });
+  window.addEventListener("scroll", reveal, { passive: true });
+  window.addEventListener("resize", reveal);
+  reveal();
 
   // Reservation / pre-order form (validated, shows on-page confirmation)
   const form = $("#orderForm"), success = $("#successBox");
