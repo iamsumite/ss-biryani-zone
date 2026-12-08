@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SS Biryani Zone | Biryani & Kebabs on NH648, Nagadenahalli – Open 24 Hours</title>
+  <meta name="claude:search" content="A one-page restaurant website for SS Biryani Zone, a 24-hour biryani and kebab restaurant. Visitors browse a filterable menu, read a Google rating summary, get directions and send a reservation or pre-order request. Dark maroon and saffron design with serif headings.">
+  <meta name="description" content="SS Biryani Zone – family restaurant on NH648, Nagadenahalli, near GITAM Bengaluru. Mutton, Zafrani, Pot and Mandi biryani, kebabs and Chinese. Open 24 hours.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="SS Biryani Zone home">
+        <span class="brand-ss">SS</span>
+        <span class="brand-text">Biryani Zone</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#parties">Parties</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="btn btn-small btn-gold">Reserve</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <div class="hero-pattern" aria-hidden="true"></div>
+    <div class="container hero-content">
+      <span class="open-badge" id="openBadge"><span class="dot"></span> Open 24 Hours</span>
+      <h1>Authentic biryani,<br><span class="accent">any hour</span> of the day.</h1>
+      <p class="hero-sub">Right next to GITAM Bengaluru: the go-to spot to hang out with friends, celebrate birthdays and dig into Mutton, Zafrani and Mandi biryani at any hour.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-gold">View Menu</a>
+        <a href="#parties" class="btn btn-outline">🎉 Host a Party</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>4.1★</strong><span>Google rating</span></div>
+        <div><strong>500+</strong><span>Google reviews</span></div>
+        <div><strong>24/7</strong><span>Always open</span></div>
+        <div><strong>₹200–600</strong><span>For two</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="about-text reveal">
+        <p class="eyebrow">About Us</p>
+        <h2>More than a meal. It's where everyone meets.</h2>
+        <p>SS Biryani Zone sits on NH648 in Nagadenahalli, just next to the GITAM Bengaluru campus. It has become the area's favourite social spot: friends meet after class, groups chill late into the night, and families drop in on weekends.</p>
+        <p>The food is the main draw. We serve dum-style biryanis, tandoori starters and Indo-Chinese dishes, with generous portions at fair prices. We're also known for hosting <strong>birthday parties and celebrations</strong>, and since the kitchen never closes, there's always hot biryani waiting.</p>
+      </div>
+      <div class="about-features reveal">
+        <div class="feature">
+          <div class="feature-icon">🍲</div>
+          <div><h3>Biryani specialists</h3><p>Mutton, Zafrani, Pot, Mandi and Hyderabadi styles.</p></div>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🕛</div>
+          <div><h3>Open round the clock</h3><p>Breakfast, lunch, dinner or 3 AM cravings.</p></div>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🎉</div>
+          <div><h3>Hangouts & parties</h3><p>A favourite place near GITAM to chill out and to celebrate birthdays.</p></div>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">💰</div>
+          <div><h3>Student-friendly prices</h3><p>Around ₹200–600 for two.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MENU ========== -->
+  <section class="section section-dark" id="menu">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Our Menu</p>
+        <h2>Customer favourites</h2>
+        <p class="muted">Filter by category. Ask at the counter for today's prices and specials.</p>
+      </div>
+      <div class="filters" id="filters" role="tablist">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="biryani">Biryani</button>
+        <button class="filter" data-filter="starters">Starters & Kebabs</button>
+        <button class="filter" data-filter="chinese">Chinese</button>
+      </div>
+      <div class="menu-grid" id="menuGrid"><!-- filled by script.js --></div>
+    </div>
+  </section>
+
+  <!-- ========== PARTIES ========== -->
+  <section class="section parties" id="parties">
+    <div class="container parties-grid">
+      <div class="parties-text reveal">
+        <p class="eyebrow">Parties & Celebrations</p>
+        <h2>Want a birthday party hosted? <span class="accent-dark">We've got you.</span></h2>
+        <p>SS Biryani Zone is well known around GITAM for hosting birthday parties and get-togethers. Tell us the date, the number of guests and what you'd like to eat. We'll set up the space and keep the biryani coming while you celebrate.</p>
+        <ul class="party-list">
+          <li>🎂 <span><strong>Birthday parties</strong>: surprise or planned, small or big</span></li>
+          <li>🎓 <span><strong>College celebrations</strong>: farewells, club and fest parties, results-day treats</span></li>
+          <li>👨‍👩‍👧 <span><strong>Family functions</strong>: get-togethers and weekend dinners</span></li>
+          <li>🍲 <span><strong>Group food</strong>: biryani pots, kebab and starter platters for the whole table</span></li>
+        </ul>
+        <button class="btn btn-maroon" id="planParty" type="button">🎉 Plan my party</button>
+      </div>
+      <div class="party-card reveal" aria-hidden="true">
+        <div class="pc-top">🎈 🎂 🎈</div>
+        <p class="pc-title">Happy Birthday!</p>
+        <p class="pc-sub">Celebrated at SS Biryani Zone</p>
+        <div class="pc-steps">
+          <div><b>1</b><span>Send your date & guest count</span></div>
+          <div><b>2</b><span>Choose your menu</span></div>
+          <div><b>3</b><span>Show up & celebrate</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== REVIEWS ========== -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">What diners say</p>
+        <h2>Rated 4.1 on Google</h2>
+        <p class="muted">Over 500 Google reviews. This is the gist of what diners mention most.</p>
+      </div>
+      <div class="review-grid">
+        <div class="review-card reveal">
+          <div class="tag-icon">🍖</div>
+          <h3>The biryani</h3>
+          <p>The Mutton and Zafrani biryanis are the dishes diners praise most, for flavour and authenticity.</p>
+        </div>
+        <div class="review-card reveal">
+          <div class="tag-icon">🍜</div>
+          <h3>Beyond biryani</h3>
+          <p>Kebabs and egg noodles also come up often as dishes worth ordering.</p>
+        </div>
+        <div class="review-card reveal">
+          <div class="tag-icon">✨</div>
+          <h3>Value & vibe</h3>
+          <p>Reviewers like the ambience, the reasonable prices and the attentive staff.</p>
+        </div>
+      </div>
+      <p class="center small muted">Summary based on public Google reviews. <a href="https://www.google.com/maps/search/?api=1&query=SS+Biryani+Zone+Nagadenahalli" target="_blank" rel="noopener">Read all reviews on Google →</a></p>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="section section-dark" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <p class="eyebrow">Location & Directions</p>
+        <h2>Find us on NH648</h2>
+        <ul class="info-list">
+          <li><span>📍</span><div><strong>Address</strong><br>NH648, Nagadenahalli, Bashettihalli,<br>Karnataka 562163, beside GITAM Bengaluru campus</div></li>
+          <li><span>🕒</span><div><strong>Hours</strong><br>Open 24 hours, 7 days a week</div></li>
+        </ul>
+        <h3 class="reach-title">How to reach us</h3>
+        <div class="reach-grid">
+          <div class="reach-card"><span>🎓</span><strong>From GITAM</strong><p>Short walk along NH648 from the campus. Look for the SS Biryani Zone board on the highway.</p></div>
+          <div class="reach-card"><span>🚆</span><strong>By train</strong><p>Get down at Doddaballapur Railway Station and take an auto towards GITAM / Nagadenahalli on NH648.</p></div>
+          <div class="reach-card"><span>🚗</span><strong>By road</strong><p>We're right on NH648, the Doddaballapur highway. Easy to stop on your way through.</p></div>
+        </div>
+        <a class="btn btn-gold dir-btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=SS+Biryani+Zone+Nagadenahalli">📍 Get directions on Google Maps</a>
+        <div class="map-wrap">
+          <iframe title="SS Biryani Zone location on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=SS+Biryani+Zone,+NH648,+Nagadenahalli,+Karnataka+562163&output=embed"></iframe>
+        </div>
+      </div>
+
+      <form class="order-form reveal" id="orderForm" novalidate>
+        <h3>Reserve · Pre-order · Party</h3>
+        <p class="muted small">Tell us when you're coming and what you'd like. We'll have it ready.</p>
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name" placeholder="e.g. Rahul" required>
+
+        <label for="type">I want to</label>
+        <select id="type" name="type">
+          <option value="Place a takeaway order">Place a takeaway order</option>
+          <option value="Book a table">Book a table</option>
+          <option value="Host a birthday party">Host a birthday party</option>
+          <option value="Host another party / get-together">Host another party / get-together</option>
+          <option value="Ask about bulk / party order">Ask about bulk / party order</option>
+          <option value="General enquiry">General enquiry</option>
+        </select>
+
+        <div class="row-2">
+          <div>
+            <label for="people">Guests / quantity</label>
+            <input type="number" id="people" name="people" min="1" value="2">
+          </div>
+          <div>
+            <label for="time">Preferred time</label>
+            <input type="time" id="time" name="time">
+          </div>
+        </div>
+        <label for="date">Date</label>
+        <input type="date" id="date" name="date">
+
+        <label for="message">Message / items</label>
+        <textarea id="message" name="message" rows="4" placeholder="e.g. 2 Mutton Biryani, 1 Chicken Kebab"></textarea>
+
+        <p class="form-error" id="formError" role="alert"></p>
+        <button type="submit" class="btn btn-gold btn-block">Send Request</button>
+        <a href="https://www.google.com/maps/dir/?api=1&destination=SS+Biryani+Zone+Nagadenahalli" target="_blank" rel="noopener" class="btn btn-outline btn-block">Get Directions</a>
+      </form>
+      <div class="order-form success" id="successBox" hidden>
+        <h3>Request received ✓</h3>
+        <p class="muted small">Here's your request summary. Show it at the counter when you arrive.</p>
+        <pre id="summary" class="summary"></pre>
+        <button class="btn btn-gold btn-block" id="newReq" type="button">Make another request</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#home" class="brand"><span class="brand-ss">SS</span><span class="brand-text">Biryani Zone</span></a>
+        <p class="small muted">NH648, Nagadenahalli, Karnataka 562163 · Open 24 hours</p>
+      </div>
+      <p class="small muted">Website built as a student web-development project with the owner's permission.<br>© <span id="year"></span> SS Biryani Zone</p>
+    </div>
+  </footer>
+
+  <a href="https://www.google.com/maps/dir/?api=1&destination=SS+Biryani+Zone+Nagadenahalli" target="_blank" rel="noopener" class="wa-float" aria-label="Get directions" title="Get directions"><span style="font-size:26px">📍</span></a>
+
+  <script src="script.js"></script>
+</body>
+</html>
